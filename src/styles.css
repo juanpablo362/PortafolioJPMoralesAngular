@@ -4,14 +4,14 @@
 
 :root {
   --ink: #111827;
-  --ink-soft: #374151;
+  --ink-soft: #1f2937;
   --paper: #f5f6f8;
   --paper-raised: #ffffff;
-  --line: #e5e7eb;
-  --muted: #6b7280;
+  --line: #d1d5db;
+  --muted: #4b5563;
   --accent: #111827;
   --accent-soft: rgba(17, 24, 39, 0.06);
-  --accent-muted: rgba(17, 24, 39, 0.2);
+  --accent-muted: rgba(17, 24, 39, 0.25);
   --danger: #b42318;
 }
 
@@ -38,7 +38,8 @@ body {
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  line-height: 1.65;
+  line-height: 1.7;
+  font-weight: 400;
 }
 
 :focus-visible {
@@ -60,7 +61,7 @@ body {
 
 @layer components {
   .section-label {
-    @apply text-xs font-mono text-muted mb-3 tracking-wide;
+    @apply text-xs font-mono font-medium text-ink-soft mb-3 tracking-wide;
   }
 
   .section-title {
@@ -68,7 +69,7 @@ body {
   }
 
   .section-subtitle {
-    @apply text-ink-soft text-base sm:text-lg max-w-2xl leading-relaxed;
+    @apply text-ink-soft text-base sm:text-lg max-w-2xl leading-relaxed font-normal;
   }
 
   .text-body {
@@ -80,7 +81,7 @@ body {
   }
 
   .text-caption {
-    @apply text-xs font-mono;
+    @apply text-xs font-mono font-medium;
     color: var(--muted);
   }
 
@@ -117,46 +118,47 @@ body {
 
   .btn-secondary {
     @apply inline-flex items-center justify-center px-5 py-2.5 text-sm font-medium transition-colors duration-150;
-    border: 1px solid var(--line);
+    border: 1px solid #9ca3af;
     color: var(--ink);
     background-color: transparent;
     border-radius: 3px;
   }
 
   .btn-secondary:hover {
-    border-color: var(--ink-soft);
+    border-color: var(--ink);
     background-color: var(--paper);
   }
 
   .btn-accent {
     @apply inline-flex items-center justify-center px-4 py-2 text-sm font-medium transition-colors duration-150;
     color: var(--ink);
-    border: 1px solid var(--line);
+    border: 1px solid #9ca3af;
     background-color: transparent;
     border-radius: 3px;
   }
 
   .btn-accent:hover {
+    border-color: var(--ink);
     background-color: var(--paper);
   }
 
   .tag {
-    @apply px-2 py-0.5 text-xs font-mono;
+    @apply px-2 py-0.5 text-xs font-mono font-medium;
     color: var(--ink-soft);
-    background-color: transparent;
+    background-color: var(--paper);
     border: 1px solid var(--line);
     border-radius: 2px;
   }
 
   .tag-accent {
     @apply tag;
-    border-color: var(--ink-soft);
+    border-color: #9ca3af;
     color: var(--ink);
   }
 
   .nav-link {
-    @apply px-3 py-2 text-sm font-mono transition-colors duration-150;
-    color: var(--muted);
+    @apply px-3 py-2 text-sm font-mono font-medium transition-colors duration-150;
+    color: var(--ink-soft);
   }
 
   .nav-link:hover {
@@ -168,8 +170,8 @@ body {
   }
 
   .filter-chip {
-    @apply px-2.5 py-1 text-xs font-mono transition-colors duration-150;
-    color: var(--muted);
+    @apply px-2.5 py-1 text-xs font-mono font-medium transition-colors duration-150;
+    color: var(--ink-soft);
     border: 1px solid transparent;
     background-color: transparent;
     border-radius: 2px;
@@ -181,7 +183,7 @@ body {
 
   .filter-chip-active {
     color: var(--ink);
-    border-color: var(--line);
+    border-color: #9ca3af;
     background-color: var(--paper);
   }
 

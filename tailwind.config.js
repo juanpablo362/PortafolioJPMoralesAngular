@@ -13,18 +13,18 @@ export default {
       colors: {
         ink: {
           DEFAULT: '#111827',
-          soft: '#374151',
+          soft: '#1f2937',
         },
         paper: {
           DEFAULT: '#f5f6f8',
           raised: '#ffffff',
         },
-        line: '#e5e7eb',
-        muted: '#6b7280',
+        line: '#d1d5db',
+        muted: '#4b5563',
         accent: {
           DEFAULT: '#111827',
           soft: 'rgba(17, 24, 39, 0.06)',
-          muted: 'rgba(17, 24, 39, 0.2)',
+          muted: 'rgba(17, 24, 39, 0.25)',
         },
       },
       borderRadius: {

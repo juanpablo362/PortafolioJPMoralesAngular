@@ -20,7 +20,7 @@
     <ng-container *ngIf="!isLoading && !error">
       <div class="mb-8 flex flex-col gap-3">
         <div class="flex flex-wrap items-center gap-1">
-          <span class="text-xs font-mono text-muted mr-2">Categoría</span>
+          <span class="text-xs font-mono font-medium text-ink-soft mr-2">Categoría</span>
           <button
             *ngFor="let category of categories"
             (click)="filterByCategory(category)"
@@ -31,7 +31,7 @@
           </button>
         </div>
         <div class="flex flex-wrap items-center gap-1">
-          <span class="text-xs font-mono text-muted mr-2">Stack</span>
+          <span class="text-xs font-mono font-medium text-ink-soft mr-2">Stack</span>
           <button
             *ngFor="let tech of technologies"
             (click)="filterByTechnology(tech)"
@@ -64,10 +64,10 @@
               <h3 class="text-xl sm:text-2xl font-semibold text-ink tracking-tight group-hover:text-ink-soft transition-colors">
                 {{ project.title }}
               </h3>
-              <span class="text-xs font-mono text-muted">{{ project.year }}</span>
+              <span class="text-xs font-mono font-medium text-ink-soft">{{ project.year }}</span>
             </div>
 
-            <p class="text-xs font-mono text-muted mb-3">
+            <p class="text-xs font-mono font-medium text-ink-soft mb-3">
               {{ project.category }} · {{ project.status }}
             </p>
 

@@ -46,7 +46,7 @@
            [href]="'#' + section.id"
            (click)="closeMobileMenu()"
            class="px-3 py-2.5 text-sm font-mono transition-colors"
-           [ngClass]="isActive(section.id) ? 'text-ink' : 'text-muted hover:text-ink'">
+           [ngClass]="isActive(section.id) ? 'text-ink' : 'text-ink-soft hover:text-ink'">
           {{ section.label }}
         </a>
         <button (click)="downloadCV()" class="btn-primary w-full mt-2 text-sm">Descargar CV</button>
