@@ -1,3 +1,10 @@
-.hero-photo-ring {
-  box-shadow: 0 0 0 1px rgba(91, 143, 217, 0.2), 0 0 50px -8px rgba(91, 143, 217, 0.35);
+.hero-atmosphere {
+  background:
+    linear-gradient(135deg, rgba(31, 107, 114, 0.08) 0%, transparent 42%),
+    linear-gradient(to bottom, transparent 60%, rgba(243, 244, 246, 0.9) 100%);
+}
+
+.hero-photo-frame {
+  border: 1px solid var(--line);
+  box-shadow: 12px 12px 0 rgba(31, 107, 114, 0.12);
 }

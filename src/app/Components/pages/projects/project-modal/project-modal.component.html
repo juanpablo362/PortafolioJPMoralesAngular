@@ -24,29 +24,29 @@
       <div class="flex flex-wrap items-center gap-2 mb-4">
         <span class="tag">{{ project.category }}</span>
         <span class="tag">{{ project.status }}</span>
-        <span class="text-xs text-zinc-400 ml-auto">{{ project.year }}</span>
+        <span class="text-xs text-muted ml-auto">{{ project.year }}</span>
       </div>
 
-      <h2 class="font-display text-2xl sm:text-3xl font-semibold text-white mb-4 tracking-tight pr-8">
+      <h2 class="font-display text-2xl sm:text-3xl font-semibold text-ink mb-4 tracking-tight pr-8">
         {{ project.title }}
       </h2>
 
-      <p class="text-zinc-300 text-sm sm:text-base leading-relaxed mb-6">
+      <p class="text-ink-soft text-sm sm:text-base leading-relaxed mb-6">
         {{ project.description }}
       </p>
 
       <div *ngIf="project.technologies?.length" class="mb-6">
-        <h4 class="text-xs font-medium uppercase tracking-widest text-zinc-400 mb-3">Tecnologías</h4>
+        <h4 class="text-sm text-muted mb-3">Tecnologías</h4>
         <div class="flex flex-wrap gap-1.5">
           <span *ngFor="let tech of project.technologies" class="tag">{{ tech }}</span>
         </div>
       </div>
 
       <div class="mb-8">
-        <h4 class="text-xs font-medium uppercase tracking-widest text-zinc-400 mb-3">Características</h4>
+        <h4 class="text-sm text-muted mb-3">Características</h4>
         <ul class="space-y-2">
-          <li *ngFor="let feature of project.features" class="text-zinc-300 text-sm flex items-start gap-2">
-            <span class="w-1 h-1 bg-zinc-500 rounded-full mt-2 shrink-0"></span>
+          <li *ngFor="let feature of project.features" class="text-ink-soft text-sm flex items-start gap-2">
+            <span class="w-1 h-1 bg-muted rounded-full mt-2 shrink-0"></span>
             {{ feature }}
           </li>
         </ul>

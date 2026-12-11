@@ -1,26 +1,29 @@
-<div class="page-mesh" aria-hidden="true"></div>
-<div class="page-grain" aria-hidden="true"></div>
+<div class="page-wash" aria-hidden="true"></div>
+
+<a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-[60] btn-primary">
+  Saltar al contenido
+</a>
 
 <app-navbar />
 
-<main>
+<main id="main-content">
   <section id="hero" class="relative">
     <app-hero />
   </section>
 
-  <section id="projects" class="border-t border-zinc-700 py-20 sm:py-28">
+  <section id="projects" class="border-t border-line py-20 sm:py-28">
     <app-projects />
   </section>
 
-  <section id="about" class="border-t border-zinc-700 py-20 sm:py-28 bg-zinc-900/40">
+  <section id="about" class="border-t border-line py-20 sm:py-28 bg-paper-raised/60">
     <app-about />
   </section>
 
-  <section id="skills" class="border-t border-zinc-700 py-20 sm:py-28">
+  <section id="skills" class="border-t border-line py-20 sm:py-28">
     <app-skills />
   </section>
 
-  <section id="contact" class="border-t border-zinc-700 py-20 sm:py-28 bg-zinc-900/40">
+  <section id="contact" class="border-t border-line py-20 sm:py-28 bg-paper-raised/60">
     <app-contact />
   </section>
 </main>

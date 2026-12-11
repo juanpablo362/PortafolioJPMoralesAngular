@@ -117,9 +117,9 @@ export class ProjectsComponent implements OnInit {
       case 'completado':
         return 'tag-accent';
       case 'en desarrollo':
-        return 'tag text-zinc-300 border-zinc-600 bg-zinc-900';
+        return 'tag';
       case 'planificado':
-        return 'tag text-zinc-400 border-zinc-700 bg-zinc-950';
+        return 'tag text-muted';
       default:
         return 'tag';
     }

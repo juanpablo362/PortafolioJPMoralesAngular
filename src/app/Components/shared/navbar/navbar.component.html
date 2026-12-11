@@ -1,9 +1,10 @@
 <nav class="fixed top-0 w-full z-50 transition-colors duration-300"
-     [ngClass]="isScrolled ? 'bg-zinc-950/95 backdrop-blur-sm border-b border-zinc-700' : 'bg-transparent'">
+     [ngClass]="isScrolled ? 'bg-paper/95 backdrop-blur-sm border-b border-line' : 'bg-transparent'">
   <div class="container mx-auto px-4 sm:px-6 max-w-6xl">
     <div class="flex items-center justify-between h-16">
-      <a href="#hero" class="flex items-center">
-        <img src="assets/Images/jplogo.png" alt="JP Logo" class="w-8 h-8 object-contain opacity-90">
+      <a href="#hero" class="flex items-center gap-2" aria-label="Juan Pablo Morales - Inicio">
+        <img src="assets/Images/jplogo.png" alt="" class="w-8 h-8 object-contain">
+        <span class="font-display text-sm font-semibold text-ink hidden sm:inline">Juan Pablo</span>
       </a>
 
       <div class="hidden lg:flex items-center gap-1">
@@ -22,7 +23,9 @@
       </div>
 
       <button (click)="toggleMobileMenu()"
-              class="lg:hidden p-2 text-zinc-400 hover:text-white transition-colors"
+              class="lg:hidden p-2 text-ink-soft hover:text-ink transition-colors"
+              [attr.aria-expanded]="isMobileMenuOpen"
+              aria-controls="mobile-menu"
               aria-label="Menú">
         <div class="w-5 h-5 flex flex-col justify-center items-center gap-1.5">
           <span class="w-5 h-px bg-current transition-all duration-300"
@@ -35,14 +38,15 @@
       </button>
     </div>
 
-    <div class="lg:hidden overflow-hidden transition-all duration-300"
+    <div id="mobile-menu"
+         class="lg:hidden overflow-hidden transition-all duration-300"
          [ngClass]="isMobileMenuOpen ? 'max-h-96 opacity-100 pb-4' : 'max-h-0 opacity-0'">
-      <div class="flex flex-col gap-1 pt-2 border-t border-zinc-700">
+      <div class="flex flex-col gap-1 pt-2 border-t border-line">
         <a *ngFor="let section of sections"
            [href]="'#' + section.id"
            (click)="closeMobileMenu()"
            class="px-3 py-2.5 text-sm transition-colors"
-           [ngClass]="isActive(section.id) ? 'text-white border-l-2 border-accent pl-2' : 'text-zinc-300 hover:text-white'">
+           [ngClass]="isActive(section.id) ? 'text-ink border-l-2 border-accent pl-2' : 'text-ink-soft hover:text-ink'">
           {{ section.label }}
         </a>
         <button (click)="downloadCV()" class="btn-primary w-full mt-2 text-sm">Descargar CV</button>

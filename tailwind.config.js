@@ -6,18 +6,24 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
-        display: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+        sans: ['"Source Sans 3"', 'system-ui', 'sans-serif'],
+        display: ['Archivo', 'system-ui', 'sans-serif'],
       },
       colors: {
-        accent: {
-          DEFAULT: '#5B8FD9',
-          soft: 'rgba(91, 143, 217, 0.12)',
-          muted: 'rgba(91, 143, 217, 0.35)',
+        ink: {
+          DEFAULT: '#1a1d23',
+          soft: '#3d4450',
         },
-        surface: {
-          DEFAULT: '#18181b',
-          elevated: '#27272a',
+        paper: {
+          DEFAULT: '#f3f4f6',
+          raised: '#ffffff',
+        },
+        line: '#d2d6de',
+        muted: '#5c6470',
+        accent: {
+          DEFAULT: '#1f6b72',
+          soft: 'rgba(31, 107, 114, 0.1)',
+          muted: 'rgba(31, 107, 114, 0.35)',
         },
       },
     },
