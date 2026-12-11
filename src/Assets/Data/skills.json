@@ -1,169 +1,82 @@
 {
   "categories": [
     {
+      "name": "Backend",
+      "icon": "",
+      "color": "neutral",
+      "skills": [
+        { "name": "C# / .NET", "level": 0, "years": 2, "icon": "", "description": "" },
+        { "name": "ASP.NET Core", "level": 0, "years": 2, "icon": "", "description": "" },
+        { "name": "Entity Framework Core", "level": 0, "years": 2, "icon": "", "description": "" },
+        { "name": "Dapper", "level": 0, "years": 1, "icon": "", "description": "" },
+        { "name": "NestJS", "level": 0, "years": 1, "icon": "", "description": "" },
+        { "name": "APIs REST", "level": 0, "years": 2, "icon": "", "description": "" }
+      ]
+    },
+    {
       "name": "Frontend",
-      "icon": "💻",
-      "color": "purple",
+      "icon": "",
+      "color": "neutral",
       "skills": [
-        {
-          "name": "Angular",
-          "level": 75,
-          "years": 3,
-          "icon": "angular",
-          "description": "Framework principal para desarrollo frontend escalable y modular."
-        },
-        {
-          "name": "TypeScript",
-          "level": 70,
-          "years": 3,
-          "icon": "typescript",
-          "description": "Superset de JavaScript que aporta seguridad y escalabilidad al código."
-        },
-        {
-          "name": "Tailwind CSS",
-          "level": 88,
-          "years": 3,
-          "icon": "tailwind",
-          "description": "Framework utility-first para diseño responsivo y ágil."
-        },
-        {
-          "name": "UI/UX Design",
-          "level": 80,
-          "years": 2,
-          "icon": "ux",
-          "description": "Principios y herramientas para crear interfaces intuitivas y atractivas."
-        }
+        { "name": "Angular", "level": 0, "years": 2, "icon": "", "description": "" },
+        { "name": "TypeScript", "level": 0, "years": 2, "icon": "", "description": "" },
+        { "name": "JavaScript", "level": 0, "years": 2, "icon": "", "description": "" },
+        { "name": "RxJS", "level": 0, "years": 2, "icon": "", "description": "" },
+        { "name": "HTML / CSS", "level": 0, "years": 2, "icon": "", "description": "" },
+        { "name": "Tailwind CSS", "level": 0, "years": 1, "icon": "", "description": "" }
       ]
     },
     {
-      "name": "Backend & Automatización",
-      "icon": "⚙️",
-      "color": "green",
+      "name": "Bases de datos",
+      "icon": "",
+      "color": "neutral",
       "skills": [
-        {
-          "name": ".NET",
-          "level": 70,
-          "years": 3,
-          "icon": "dotnet",
-          "description": "Framework robusto para desarrollo backend, APIs y microservicios."
-        },
-        {
-          "name": "Node.js",
-          "level": 55,
-          "years": 2,
-          "icon": "nodejs",
-          "description": "Runtime para crear servicios backend ligeros y escalables."
-        },
-        {
-          "name": "Python",
-          "level": 45,
-          "years": 1,
-          "icon": "python",
-          "description": "Lenguaje versátil para automatización, scripting y desarrollo AI."
-        },
-        {
-          "name": "Automatización de Procesos",
-          "level": 75,
-          "years": 2,
-          "icon": "automation",
-          "description": "Uso de scripts y herramientas para optimizar flujos y tareas repetitivas."
-        }
+        { "name": "PostgreSQL", "level": 0, "years": 2, "icon": "", "description": "" },
+        { "name": "SQL Server", "level": 0, "years": 1, "icon": "", "description": "" },
+        { "name": "MongoDB", "level": 0, "years": 1, "icon": "", "description": "" },
+        { "name": "SQL / modelado relacional", "level": 0, "years": 2, "icon": "", "description": "" }
       ]
     },
     {
-      "name": "Base de Datos y Arquitectura",
-      "icon": "🗄️",
-      "color": "blue",
+      "name": "Cloud y DevOps",
+      "icon": "",
+      "color": "neutral",
       "skills": [
-        {
-          "name": "PostgreSQL",
-          "level": 75,
-          "years": 3,
-          "icon": "postgresql",
-          "description": "Base de datos relacional, soporte para modelado avanzado y consultas complejas."
-        },
-        {
-          "name": "MongoDB",
-          "level": 50,
-          "years": 2,
-          "icon": "mongodb",
-          "description": "Base de datos NoSQL orientada a documentos para datos flexibles."
-        },
-        {
-          "name": "Diseño de Arquitectura de Software",
-          "level": 88,
-          "years": 3,
-          "icon": "architecture",
-          "description": "Patrones, mejores prácticas y diseño de sistemas escalables y mantenibles."
-        }
+        { "name": "Microsoft Azure", "level": 0, "years": 1, "icon": "", "description": "" },
+        { "name": "Azure DevOps", "level": 0, "years": 1, "icon": "", "description": "" },
+        { "name": "GitHub Actions", "level": 0, "years": 1, "icon": "", "description": "" },
+        { "name": "Docker", "level": 0, "years": 1, "icon": "", "description": "" },
+        { "name": "CI/CD", "level": 0, "years": 1, "icon": "", "description": "" }
       ]
     },
     {
-      "name": "Cloud, DevOps e Inteligencia Artificial",
-      "icon": "☁️",
-      "color": "orange",
+      "name": "Arquitectura y herramientas",
+      "icon": "",
+      "color": "neutral",
       "skills": [
-        {
-          "name": "AWS",
-          "level": 35,
-          "years": 1,
-          "icon": "aws",
-          "description": "Implementación y gestión de infraestructura en la nube."
-        },
-        {
-          "name": "Docker",
-          "level": 42,
-          "years": 1,
-          "icon": "docker",
-          "description": "Contenerización para despliegue eficiente y reproducible."
-        },
-        {
-          "name": "CI/CD",
-          "level": 35,
-          "years": 2,
-          "icon": "cicd",
-          "description": "Automatización de pipelines de integración y despliegue continuo."
-        },
-        {
-          "name": "Inteligencia Artificial",
-          "level": 38,
-          "years": 2,
-          "icon": "ai",
-          "description": "Implementación de modelos ML, procesamiento de datos y algoritmos inteligentes."
-        }
+        { "name": "Arquitectura en capas", "level": 0, "years": 2, "icon": "", "description": "" },
+        { "name": "Patrones de diseño", "level": 0, "years": 1, "icon": "", "description": "" },
+        { "name": "UML / C4", "level": 0, "years": 1, "icon": "", "description": "" },
+        { "name": "Git / GitHub", "level": 0, "years": 2, "icon": "", "description": "" },
+        { "name": "Scrum", "level": 0, "years": 2, "icon": "", "description": "" }
       ]
     }
   ],
   "softSkills": [
     {
-      "name": "Liderazgo de Equipo",
-      "level": 90,
-      "description": "Coordinación eficiente y motivación de equipos multidisciplinarios."
+      "name": "Liderazgo de equipos",
+      "level": 0,
+      "description": "Coordinación de requerimientos, tareas y validaciones en equipos ágiles."
     },
     {
-      "name": "Comunicación Efectiva",
-      "level": 88,
-      "description": "Interacción clara con stakeholders, facilitando la toma de decisiones."
+      "name": "Análisis de requerimientos",
+      "level": 0,
+      "description": "Traducción de necesidades institucionales a funcionalidades y reglas de negocio."
     },
     {
-      "name": "Resolución de Problemas",
-      "level": 92,
-      "description": "Análisis profundo y soluciones pragmáticas en entornos complejos."
-    },
-    {
-      "name": "Aprendizaje Continuo",
-      "level": 95,
-      "description": "Adaptabilidad y actualización constante en tecnologías emergentes."
-    },
-    {
-      "name": "Gestión Ágil de Proyectos",
-      "level": 85,
-      "description": "Planificación y ejecución mediante metodologías Scrum y Kanban."
-    },
-    {
-      "name": "Contribución Open Source",
-      "level": 75,
-      "description": "Participación activa en proyectos comunitarios y documentación técnica."
+      "name": "Resolución de problemas",
+      "level": 0,
+      "description": "Diseño de soluciones pragmáticas en entornos institucionales y gubernamentales."
     }
   ]
 }

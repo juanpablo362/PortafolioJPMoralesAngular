@@ -26,6 +26,10 @@ export class ProjectsComponent implements OnInit {
 
   constructor(private dataService: DataService) {}
 
+  revealDelay(index: number): number {
+    return Math.min(index, 4) * 40;
+  }
+
   ngOnInit(): void {
     this.loadProjects();
   }

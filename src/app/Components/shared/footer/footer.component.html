@@ -1,19 +1,18 @@
-<footer class="border-t border-line bg-paper-raised/80">
+<footer class="border-t border-line">
   <div class="container mx-auto px-4 sm:px-6 max-w-6xl py-12">
     <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
       <div>
-        <a href="#hero" class="inline-flex items-center gap-2 mb-4" aria-label="Juan Pablo Morales - Inicio">
-          <img src="assets/Images/jplogo.png" alt="" class="w-8 h-8 object-contain">
-          <span class="font-display text-sm font-semibold text-ink">Juan Pablo</span>
+        <a href="#hero" class="inline-block mb-3" aria-label="Juan Pablo Morales - Inicio">
+          <span class="text-sm font-medium text-ink">Juan Pablo Morales</span>
         </a>
         <p class="text-muted text-sm leading-relaxed max-w-xs">
-          {{ personalInfo?.title || 'Desarrollador Full Stack' }} enfocado en crear soluciones web claras y bien estructuradas.
+          {{ personalInfo?.title || 'Desarrollador de software' }}.
         </p>
       </div>
 
       <div>
-        <h3 class="text-sm font-medium text-ink mb-4 font-display">Enlaces</h3>
-        <ul class="space-y-2 text-sm text-muted">
+        <h3 class="text-xs font-mono text-muted mb-4">Enlaces</h3>
+        <ul class="space-y-2 text-sm text-ink-soft">
           <li><a href="#hero" class="hover:text-ink transition-colors">Inicio</a></li>
           <li><a href="#projects" class="hover:text-ink transition-colors">Proyectos</a></li>
           <li><a href="#about" class="hover:text-ink transition-colors">Sobre mí</a></li>
@@ -23,25 +22,25 @@
       </div>
 
       <div *ngIf="personalInfo">
-        <h3 class="text-sm font-medium text-ink mb-4 font-display">Contacto</h3>
-        <ul class="text-sm text-muted space-y-2">
+        <h3 class="text-xs font-mono text-muted mb-4">Contacto</h3>
+        <ul class="text-sm text-ink-soft space-y-2">
           <li>{{ personalInfo.location }}</li>
           <li>
             <a [href]="'mailto:' + personalInfo.email" class="hover:text-ink transition-colors">
               {{ personalInfo.email }}
             </a>
           </li>
-          <li>
-            <a [href]="'tel:' + personalInfo.phone" class="hover:text-ink transition-colors">
-              {{ personalInfo.phone }}
+          <li *ngIf="personalInfo.website">
+            <a [href]="personalInfo.website" target="_blank" rel="noopener noreferrer" class="hover:text-ink transition-colors">
+              jpmorales.dev
             </a>
           </li>
         </ul>
       </div>
     </div>
 
-    <div class="mt-10 pt-6 border-t border-line text-center text-xs text-muted">
-      <p>&copy; {{ currentYear | date: 'yyyy' }} {{ personalInfo?.name || 'Juan Pablo Morales' }}. Todos los derechos reservados.</p>
+    <div class="mt-10 pt-6 border-t border-line text-center text-xs font-mono text-muted">
+      <p>&copy; {{ currentYear | date: 'yyyy' }} {{ personalInfo?.name || 'Juan Pablo Morales' }}</p>
     </div>
   </div>
 </footer>

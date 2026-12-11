@@ -1,5 +1,6 @@
 <div>
-  <div class="container mx-auto px-4 sm:px-6 max-w-6xl mb-14" appScrollReveal>
+  <div class="container mx-auto px-4 sm:px-6 max-w-6xl mb-12" appScrollReveal>
+    <p class="section-label">Profile</p>
     <h2 class="section-title">Sobre mí</h2>
     <p class="section-subtitle mt-4">
       Experiencia en desarrollo de software para instituciones educativas y gobierno digital.
@@ -7,7 +8,7 @@
   </div>
 
   <div *ngIf="isLoading" class="flex justify-center py-20">
-    <div class="w-8 h-8 border-2 border-line border-t-accent rounded-full animate-spin"></div>
+    <div class="w-7 h-7 border border-line border-t-ink rounded-full animate-spin"></div>
   </div>
 
   <div *ngIf="error" class="text-center py-20 container mx-auto px-4">
@@ -16,45 +17,47 @@
   </div>
 
   <div *ngIf="!isLoading && !error && aboutData" class="container mx-auto px-4 sm:px-6 max-w-6xl">
-    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-      <aside class="lg:col-span-1">
-        <div class="lg:sticky lg:top-24 space-y-6" appScrollReveal>
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14">
+      <aside class="lg:col-span-4" appScrollReveal>
+        <div class="lg:sticky lg:top-20 space-y-5">
           <div>
-            <h3 class="font-display text-lg font-semibold text-ink mb-1">{{ aboutData.personal.name }}</h3>
+            <h3 class="text-lg font-semibold text-ink mb-1">{{ aboutData.personal.name }}</h3>
             <p class="text-ink-soft text-sm mb-5">{{ aboutData.personal.title }}</p>
-
-            <div class="space-y-3 text-sm text-ink-soft">
-              <p>{{ aboutData.personal.location }}</p>
-              <p>
-                <a [href]="'mailto:' + aboutData.personal.email" class="hover:text-ink transition-colors">
-                  {{ aboutData.personal.email }}
-                </a>
-              </p>
-              <p>
-                <a [href]="'tel:' + aboutData.personal.phone" class="hover:text-ink transition-colors">
-                  {{ aboutData.personal.phone }}
-                </a>
-              </p>
-            </div>
+            <dl class="space-y-3 text-sm">
+              <div>
+                <dt class="text-xs font-mono text-muted mb-0.5">Ubicación</dt>
+                <dd class="text-ink-soft">{{ aboutData.personal.location }}</dd>
+              </div>
+              <div>
+                <dt class="text-xs font-mono text-muted mb-0.5">Email</dt>
+                <dd>
+                  <a [href]="'mailto:' + aboutData.personal.email" class="text-ink-soft hover:text-ink transition-colors">
+                    {{ aboutData.personal.email }}
+                  </a>
+                </dd>
+              </div>
+              <div>
+                <dt class="text-xs font-mono text-muted mb-0.5">Teléfono</dt>
+                <dd>
+                  <a [href]="'tel:' + aboutData.personal.phone" class="text-ink-soft hover:text-ink transition-colors">
+                    {{ aboutData.personal.phone }}
+                  </a>
+                </dd>
+              </div>
+            </dl>
           </div>
 
-          <div class="flex gap-3">
+          <div class="flex flex-wrap gap-2 pt-2">
             <a [href]="aboutData.personal.linkedin" target="_blank" rel="noopener noreferrer"
-               class="btn-secondary text-xs !px-3"
-               aria-label="LinkedIn">
-              LinkedIn
-            </a>
+               class="btn-secondary text-xs !px-3" aria-label="LinkedIn">LinkedIn</a>
             <a [href]="aboutData.personal.github" target="_blank" rel="noopener noreferrer"
-               class="btn-secondary text-xs !px-3"
-               aria-label="GitHub">
-              GitHub
-            </a>
+               class="btn-secondary text-xs !px-3" aria-label="GitHub">GitHub</a>
           </div>
         </div>
       </aside>
 
-      <div class="lg:col-span-2">
-        <div class="flex flex-wrap gap-2 mb-6 border-b border-line pb-4" role="tablist" aria-label="Secciones del perfil">
+      <div class="lg:col-span-8">
+        <div class="flex flex-wrap gap-1 mb-8 border-b border-line pb-3" role="tablist" aria-label="Secciones del perfil">
           <button
             *ngFor="let tab of ['experience', 'education', 'languages', 'interests']"
             type="button"
@@ -62,27 +65,27 @@
             (click)="setActiveTab(tab)"
             [attr.aria-selected]="activeTab === tab"
             [class]="activeTab === tab
-              ? 'px-4 py-2 text-sm font-medium text-ink bg-paper-raised rounded-md border border-line'
-              : 'px-4 py-2 text-sm text-muted hover:text-ink transition-colors'">
+              ? 'px-3 py-2 text-xs font-mono text-ink border border-line bg-paper-raised'
+              : 'px-3 py-2 text-xs font-mono text-muted hover:text-ink transition-colors'">
             {{ tab === 'experience' ? 'Experiencia' : tab === 'education' ? 'Educación' : tab === 'languages' ? 'Idiomas' : 'Intereses' }}
           </button>
         </div>
 
-        <div class="border-t border-line pt-6 sm:pt-8" appScrollReveal="80">
+        <div appScrollReveal="60">
           <div *ngIf="activeTab === 'experience'">
-            <h3 class="text-lg font-medium text-ink mb-6 font-display">Experiencia profesional</h3>
-            <div class="space-y-8">
+            <h3 class="text-xs font-mono text-muted mb-6">Experiencia profesional</h3>
+            <div class="space-y-0">
               <div
                 *ngFor="let exp of aboutData.experience; let i = index"
-                class="pb-8 last:pb-0 border-b border-line last:border-0 pl-4 border-l-2"
-                style="border-left-color: var(--accent-muted);"
-                [appScrollReveal]="i * 80">
+                class="relative pl-5 pb-10 last:pb-0 border-l border-line"
+                [appScrollReveal]="i * 60">
+                <span class="absolute left-0 top-1.5 w-2 h-2 -translate-x-[4.5px] bg-ink"></span>
                 <div class="flex flex-col sm:flex-row sm:justify-between gap-1 mb-3">
                   <div>
-                    <p class="text-ink font-medium">{{ exp.position }}</p>
+                    <p class="text-ink font-semibold">{{ exp.position }}</p>
                     <p class="text-ink-soft text-sm">{{ exp.company }}</p>
                   </div>
-                  <div class="text-muted text-xs sm:text-right">
+                  <div class="text-muted text-xs font-mono sm:text-right shrink-0">
                     <p>{{ exp.period }}</p>
                     <p>{{ exp.location }}</p>
                   </div>
@@ -91,9 +94,10 @@
                 <div class="flex flex-wrap gap-1.5 mb-4">
                   <span *ngFor="let tech of exp.technologies" class="tag">{{ tech }}</span>
                 </div>
-                <ul class="space-y-1.5">
+                <ul class="space-y-2">
                   <li *ngFor="let achievement of exp.achievements" class="text-ink-soft text-sm flex gap-2">
-                    <span class="text-muted shrink-0">—</span>{{ achievement }}
+                    <span class="text-muted shrink-0 font-mono">—</span>
+                    <span>{{ achievement }}</span>
                   </li>
                 </ul>
               </div>
@@ -101,37 +105,37 @@
           </div>
 
           <div *ngIf="activeTab === 'education'">
-            <h3 class="text-lg font-medium text-ink mb-6 font-display">Educación</h3>
-            <div class="space-y-6">
-              <div *ngFor="let edu of aboutData.education" class="border-b border-line pb-6 last:border-0 last:pb-0">
+            <h3 class="text-xs font-mono text-muted mb-6">Educación</h3>
+            <div class="space-y-0">
+              <div *ngFor="let edu of aboutData.education" class="relative pl-5 pb-8 last:pb-0 border-l border-line">
+                <span class="absolute left-0 top-1.5 w-2 h-2 -translate-x-[4.5px] bg-ink"></span>
                 <div class="flex flex-col sm:flex-row sm:justify-between gap-2 mb-2">
                   <div>
-                    <p class="text-ink font-medium">{{ edu.degree }}</p>
+                    <p class="text-ink font-semibold">{{ edu.degree }}</p>
                     <p class="text-ink-soft text-sm">{{ edu.institution }}</p>
                   </div>
-                  <div class="text-muted text-xs">
+                  <div class="text-muted text-xs font-mono">
                     <p>{{ edu.period }}</p>
                     <p>{{ edu.location }}</p>
                   </div>
                 </div>
                 <p class="text-ink-soft text-sm">{{ edu.description }}</p>
-                <p *ngIf="edu.gpa !== 'N/A'" class="text-muted text-xs mt-2">GPA: {{ edu.gpa }}</p>
               </div>
             </div>
           </div>
 
           <div *ngIf="activeTab === 'languages'">
-            <h3 class="text-lg font-medium text-ink mb-6 font-display">Idiomas</h3>
-            <ul class="space-y-4">
-              <li *ngFor="let lang of aboutData.languages" class="flex justify-between text-sm gap-4 border-b border-line pb-3 last:border-0">
+            <h3 class="text-xs font-mono text-muted mb-6">Idiomas</h3>
+            <ul class="divide-y divide-line border-t border-b border-line">
+              <li *ngFor="let lang of aboutData.languages" class="flex justify-between text-sm gap-4 py-3">
                 <span class="text-ink font-medium">{{ lang.language }}</span>
-                <span class="text-muted">{{ lang.level }}</span>
+                <span class="text-muted font-mono text-xs">{{ lang.level }}</span>
               </li>
             </ul>
           </div>
 
           <div *ngIf="activeTab === 'interests'">
-            <h3 class="text-lg font-medium text-ink mb-6 font-display">Intereses</h3>
+            <h3 class="text-xs font-mono text-muted mb-6">Intereses</h3>
             <div class="flex flex-wrap gap-2">
               <span *ngFor="let interest of aboutData.interests" class="tag">{{ interest }}</span>
             </div>

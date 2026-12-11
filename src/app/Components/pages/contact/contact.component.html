@@ -1,5 +1,6 @@
 <div>
-  <div class="container mx-auto px-4 sm:px-6 max-w-6xl mb-14" appScrollReveal>
+  <div class="container mx-auto px-4 sm:px-6 max-w-6xl mb-12" appScrollReveal>
+    <p class="section-label">Contact</p>
     <h2 class="section-title mb-4">Contacto</h2>
     <p class="section-subtitle">
       ¿Tienes una pregunta o una propuesta? Estaré encantado de leerte.
@@ -7,32 +8,36 @@
   </div>
 
   <div class="container mx-auto px-4 sm:px-6 max-w-6xl">
-    <div class="grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-14">
-      <aside *ngIf="personalInfo" class="lg:col-span-2" appScrollReveal="80">
-        <div class="space-y-5 text-sm">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
+      <aside *ngIf="personalInfo" class="lg:col-span-4" appScrollReveal="60">
+        <dl class="space-y-5 text-sm">
           <div>
-            <p class="text-muted text-xs mb-1">Ubicación</p>
-            <p class="text-ink">{{ personalInfo.location }}</p>
+            <dt class="text-xs font-mono text-muted mb-1">Ubicación</dt>
+            <dd class="text-ink">{{ personalInfo.location }}</dd>
           </div>
           <div>
-            <p class="text-muted text-xs mb-1">Email</p>
-            <a [href]="'mailto:' + personalInfo.email" class="text-ink hover:text-accent transition-colors">
-              {{ personalInfo.email }}
-            </a>
+            <dt class="text-xs font-mono text-muted mb-1">Email</dt>
+            <dd>
+              <a [href]="'mailto:' + personalInfo.email" class="text-ink hover:underline underline-offset-2">
+                {{ personalInfo.email }}
+              </a>
+            </dd>
           </div>
           <div>
-            <p class="text-muted text-xs mb-1">Teléfono</p>
-            <a [href]="'tel:' + personalInfo.phone" class="text-ink hover:text-accent transition-colors">
-              {{ personalInfo.phone }}
-            </a>
+            <dt class="text-xs font-mono text-muted mb-1">Teléfono</dt>
+            <dd>
+              <a [href]="'tel:' + personalInfo.phone" class="text-ink hover:underline underline-offset-2">
+                {{ personalInfo.phone }}
+              </a>
+            </dd>
           </div>
-        </div>
+        </dl>
 
-        <div class="flex gap-3 mt-8">
+        <div class="flex gap-2 mt-8">
           <a [href]="personalInfo.linkedin" target="_blank" rel="noopener noreferrer"
-             class="btn-secondary flex-1 text-xs !px-3">LinkedIn</a>
+             class="btn-secondary text-xs !px-3">LinkedIn</a>
           <a [href]="personalInfo.github" target="_blank" rel="noopener noreferrer"
-             class="btn-secondary flex-1 text-xs !px-3">GitHub</a>
+             class="btn-secondary text-xs !px-3">GitHub</a>
         </div>
 
         <p class="text-ink-soft text-sm mt-6 leading-relaxed">
@@ -40,14 +45,14 @@
         </p>
       </aside>
 
-      <div class="lg:col-span-3" appScrollReveal="140">
+      <div class="lg:col-span-8" appScrollReveal="100">
         <form
           [formGroup]="contactForm"
           (ngSubmit)="sendEmail()"
-          class="space-y-5">
+          class="space-y-5 max-w-xl">
 
           <div>
-            <label for="from_name" class="block text-sm text-ink mb-1.5">Nombre</label>
+            <label for="from_name" class="block text-xs font-mono text-muted mb-1.5">Nombre</label>
             <input
               type="text"
               id="from_name"
@@ -60,7 +65,7 @@
           </div>
 
           <div>
-            <label for="from_email" class="block text-sm text-ink mb-1.5">Email</label>
+            <label for="from_email" class="block text-xs font-mono text-muted mb-1.5">Email</label>
             <input
               type="email"
               id="from_email"
@@ -79,7 +84,7 @@
           </div>
 
           <div>
-            <label for="message" class="block text-sm text-ink mb-1.5">Mensaje</label>
+            <label for="message" class="block text-xs font-mono text-muted mb-1.5">Mensaje</label>
             <textarea
               id="message"
               formControlName="message"
@@ -94,18 +99,18 @@
           <button
             type="submit"
             [disabled]="contactForm.invalid || isSending"
-            class="btn-primary w-full disabled:opacity-40 disabled:cursor-not-allowed">
+            class="btn-primary disabled:opacity-40 disabled:cursor-not-allowed">
             <span *ngIf="!isSending">Enviar mensaje</span>
             <span *ngIf="isSending" class="flex items-center gap-2 justify-center">
-              <span class="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin"></span>
+              <span class="w-4 h-4 border border-white/30 border-t-white rounded-full animate-spin"></span>
               Enviando...
             </span>
           </button>
 
-          <p *ngIf="sendSuccess" class="text-sm text-ink text-center py-2 border border-line bg-paper-raised rounded-md" role="status">
+          <p *ngIf="sendSuccess" class="text-sm text-ink py-2 border-t border-line" role="status">
             Mensaje enviado con éxito. Gracias por contactarme.
           </p>
-          <p *ngIf="sendError" class="text-sm text-center py-2 border rounded-md field-error-text !mt-0 border-[color:var(--danger)] bg-red-50" role="alert">
+          <p *ngIf="sendError" class="text-sm field-error-text !mt-0 py-2 border-t border-[color:var(--danger)]" role="alert">
             {{ sendError }}
           </p>
         </form>

@@ -6,25 +6,31 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['"Source Sans 3"', 'system-ui', 'sans-serif'],
-        display: ['Archivo', 'system-ui', 'sans-serif'],
+        sans: ['"IBM Plex Sans"', 'system-ui', 'sans-serif'],
+        mono: ['"IBM Plex Mono"', 'ui-monospace', 'monospace'],
+        display: ['"IBM Plex Sans"', 'system-ui', 'sans-serif'],
       },
       colors: {
         ink: {
-          DEFAULT: '#1a1d23',
-          soft: '#3d4450',
+          DEFAULT: '#111827',
+          soft: '#374151',
         },
         paper: {
-          DEFAULT: '#f3f4f6',
+          DEFAULT: '#f5f6f8',
           raised: '#ffffff',
         },
-        line: '#d2d6de',
-        muted: '#5c6470',
+        line: '#e5e7eb',
+        muted: '#6b7280',
         accent: {
-          DEFAULT: '#1f6b72',
-          soft: 'rgba(31, 107, 114, 0.1)',
-          muted: 'rgba(31, 107, 114, 0.35)',
+          DEFAULT: '#111827',
+          soft: 'rgba(17, 24, 39, 0.06)',
+          muted: 'rgba(17, 24, 39, 0.2)',
         },
+      },
+      borderRadius: {
+        sm: '2px',
+        DEFAULT: '3px',
+        md: '4px',
       },
     },
   },

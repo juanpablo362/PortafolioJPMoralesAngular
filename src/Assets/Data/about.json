@@ -1,92 +1,62 @@
 {
   "personal": {
-    "name": "Juan Pablo",
-    "title": "Desarrollador Full Stack Jr.",
-    "bio": "Desarrollo sistemas web con Angular, .NET y PostgreSQL en equipo Scrum. Actualmente en el Laboratorio Digital de la UTS, construyendo soluciones para la universidad y proyectos de Gobierno Digital.",
-    "highlightStack": ["Angular", ".NET", "PostgreSQL"],
-    "location": "Ciudad Obregón, Sonora",
+    "name": "Juan Pablo Morales",
+    "title": "Desarrollador de software · Backend y arquitectura",
+    "bio": "Desarrollo soluciones institucionales y gubernamentales con .NET, Angular, NestJS y PostgreSQL. Experiencia en APIs REST, integración de sistemas y coordinación de equipos ágiles. Estudiante de Ingeniería en Desarrollo y Gestión de Software, con enfoque en backend y arquitectura.",
+    "highlightStack": [".NET", "Angular", "NestJS", "PostgreSQL"],
+    "location": "Ciudad Obregón, Sonora, México",
     "email": "jpmoralescontacto@gmail.com",
     "phone": "+52 (644) 260-1855",
+    "website": "https://www.jpmorales.dev",
     "linkedin": "https://www.linkedin.com/in/jpmoralescontacto/",
     "github": "https://github.com/juanpablo362",
+    "twitter": "",
     "avatar": "/fotoPro.jpg"
   },
   "experience": [
     {
       "id": 1,
-      "position": "Desarrollador Full Stack Jr.",
-      "company": "laboratorio Digital - Universidad Tecnológica del Sur de Sonora (UTS)",
-      "period": "2024 - Presente",
+      "position": "Desarrollador Full Stack",
+      "company": "Programa de Laboratorios Digitales — Agencia de Transformación Digital y Telecomunicaciones (ATDT)",
+      "period": "2024 – 2026",
       "location": "Ciudad Obregón, Sonora",
-      "description": "Formo parte de un equipo ágil de 5 desarrolladores que crea soluciones tecnológicas internas para la universidad y proyectos de Gobierno Digital. He trabajado con Angular, .NET, PostgreSQL, Git y Notion, bajo metodología Scrum. Participé en el desarrollo del sistema de solicitudes de recuperación académica, desde desde reuniones con autoridades y el levantamiento de requerimientos hasta la implementación de módulos clave. Diseñé el módulo de rol Caja y la pantalla para docentes en Angular, además de colaborar en la estructura de la base de datos y lógica backend.",
-      "technologies": ["Angular", ".NET Web API", "PostgreSQL", "Git", "Notion"],
+      "description": "Desarrollo de soluciones institucionales y de gobierno digital con .NET, NestJS, Angular y PostgreSQL: APIs REST, bases de datos relacionales, integraciones y reglas de negocio bajo principios de arquitectura de software.",
+      "technologies": [".NET", "NestJS", "Angular", "PostgreSQL", "APIs REST", "Scrum"],
       "achievements": [
-                "Aceleracion de procesos",
-                "Mejora en el proceso y administración de recuperación académica",
-                "Mejora de la experiencia del usuario",
-                "Reduccion de tareas repetitivas",
-        "Implementación de autenticación y control de roles",
-        "Diseño de base de datos relacional optimizada",
-        "Interfaz moderna y funcional",
-        "Diseño de diagramas y scripts reutilizables para otros módulos internos"
+        "Lideré un equipo de cuatro integrantes en el módulo de Planeación del Servicio Profesional de Carrera (Oficialía Mayor de Sonora): requerimientos, tareas, validaciones y funcionalidades para estructuras orgánicas, puestos y plazas. Desarrollo concluido, pendiente de implementación.",
+        "Colaboré en el Sistema de Solicitud de Exámenes de Regularización (SSERUTS). En piloto con 20 alumnos y personal administrativo, el tiempo de gestión pasó de 1–3 días a menos de 30 minutos, con 100% de trazabilidad y satisfacción 4.9/5.",
+        "Desarrollé de manera autónoma el Sistema de Caja de la UTS, sustituyendo la gestión de comprobantes por correo por una plataforma centralizada de revisión, validación, historiales y estadísticas operativas.",
+        "Desarrollé APIs REST, modelado relacional e integraciones institucionales aplicando arquitectura en capas y patrones de diseño."
       ]
     }
   ],
   "education": [
     {
       "id": 1,
-      "degree": "TSU en Tecnologías de la Información - Área Desarrollo de Software Multiplataforma",
-      "institution": "UTS - Universidad Tecnológica del Sur de Sonora",
-      "period": "2023 - 2025",
+      "degree": "Ingeniería en Desarrollo y Gestión de Software",
+      "institution": "Universidad Tecnológica del Sur de Sonora (UTS)",
+      "period": "Agosto 2025 – Abril 2027 (En curso)",
       "location": "Ciudad Obregón, Sonora",
-      "description": "Formación técnica enfocada en desarrollo de software, bases de datos, web APIs, móviles y arquitectura por capas.",
-      "gpa": "9.5/10"
+      "description": "Formación orientada a arquitectura de software, calidad, seguridad y gestión de proyectos.",
+      "gpa": "N/A"
     },
     {
       "id": 2,
-      "degree": "Ingeniería en Software (en curso)",
-      "institution": "UTS - Universidad Tecnológica del Sur de Sonora",
-      "period": "Agosto 2025 - 2027",
+      "degree": "Técnico Superior Universitario en Tecnologías de la Información — Desarrollo de Software Multiplataforma",
+      "institution": "Universidad Tecnológica del Sur de Sonora (UTS)",
+      "period": "Agosto 2023 – Agosto 2025",
       "location": "Ciudad Obregón, Sonora",
-      "description": "Formación profesional orientada a arquitectura, calidad de software, seguridad y DevOps.",
+      "description": "Formación técnica en desarrollo de software, bases de datos, APIs web y arquitectura por capas.",
       "gpa": "N/A"
     }
   ],
-  "certifications": [
-    {
-      "name": "Curso Profesional de Angular",
-      "issuer": "Platzi",
-      "date": "2024",
-      "expiry": "N/A",
-      "id": "PLTZ-ANG-123"
-    },
-    {
-      "name": "Curso de .NET API RESTful",
-      "issuer": "Udemy",
-      "date": "2024",
-      "expiry": "N/A",
-      "id": "UDM-DNET-456"
-    },
-    {
-      "name": "Curso de PostgreSQL con Prácticas",
-      "issuer": "CodigoFacilito",
-      "date": "2024",
-      "expiry": "N/A",
-      "id": "OPBC-PSQL-789"
-    }
-  ],
+  "certifications": [],
   "interests": [
-  "Arquitectura de Software",
-  "Inteligencia Artificial",
-  "Automatización de Procesos",
-  "UI/UX",
-  "Open Source y Documentación Técnica",
-  "Desarrollo Web Full Stack",
-  "DevOps y CI/CD",
-  "Machine Learning aplicado",
-  "Diseño de Arquitecturas Escalables",
-  "Mentoría y liderazgo técnico"
-
+    "Arquitectura de software",
+    "APIs e integración de sistemas",
+    "Gobierno digital",
+    "Backend .NET / NestJS",
+    "DevOps y CI/CD"
   ],
   "languages": [
     {
@@ -96,13 +66,8 @@
     },
     {
       "language": "Inglés",
-      "level": "B2",
+      "level": "B2 (autoevaluado)",
       "proficiency": 70
-    },
-    {
-      "language": "Chino Mandarín",
-      "level": "A2",
-      "proficiency": 30
     }
   ]
 }
