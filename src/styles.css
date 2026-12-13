@@ -33,7 +33,7 @@ html, body {
 
 body {
   font-family: 'IBM Plex Sans', system-ui, sans-serif;
-  background-color: var(--paper-raised);
+  background-color: var(--paper);
   color: var(--ink);
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
