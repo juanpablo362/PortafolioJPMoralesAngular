@@ -53,20 +53,30 @@
   },
   {
     "id": 3,
-    "title": "Planeación SPC — Oficialía Mayor de Sonora",
-    "description": "Módulo de Planeación del Servicio Profesional de Carrera para estructuras orgánicas, puestos y plazas. Lideré un equipo de cuatro integrantes coordinando requerimientos, tareas, validaciones y desarrollo. Desarrollo concluido, pendiente de implementación.",
-    "image": "assets/Images/taskmaster.png",
-    "technologies": [".NET", "NestJS", "Angular", "PostgreSQL"],
+    "title": "Subsistema de Planeación y Estructuras (SPC Sonora)",
+    "description": "La gestión de estructuras organizacionales, plazas y descripciones de puesto del Gobierno del Estado de Sonora dependía de procesos manuales y archivos dispersos, lo que dificultaba la trazabilidad y la validación presupuestal. Desarrollamos para la Oficialía Mayor una plataforma web modular que centraliza dependencias, unidades administrativas, tabuladores, puestos tipo y plazas, y que administra la estructura autorizada antes que a las personas.",
+    "image": "assets/Images/spc-organigrama.png",
+    "images": [
+      { "src": "assets/Images/spc-organigrama.png", "caption": "Organigrama dinámico generado a partir del modelo jerárquico de plazas, con resumen por nivel (usuario censurado)." },
+      { "src": "assets/Images/spc-login.png", "caption": "Acceso al sistema mediante Llave MX (credenciales censuradas)." }
+    ],
+    "role": "Líder técnico y de proyecto de un equipo de cuatro integrantes, con coordinación funcional, técnica y de producto. Fungí como puente entre los requerimientos normativos de la Dirección de Estructuras y Puestos (Oficialía Mayor) y la ejecución técnica: coordiné el levantamiento de requerimientos, la arquitectura funcional, la depuración de reglas de negocio, la asignación de tareas y las validaciones con áreas normativas y usuarios clave.",
+    "confidential": true,
+    "technologies": ["Angular", "PrimeNG", "NestJS", "TypeORM", "PostgreSQL"],
     "category": "Gobierno digital",
     "year": 2025,
     "status": "Completado",
     "github": "",
     "demo": "",
     "features": [
-      "Gestión de estructuras orgánicas, puestos y plazas",
-      "Liderazgo de equipo de 4 personas",
-      "Coordinación de requerimientos y validaciones",
-      "Integración institucional ATDT"
+      "Ciclo de vida de plazas: creación, modificación, reubicación, congelamiento y cancelación",
+      "Organigramas dinámicos con modelo jerárquico padre–hijo (closure tables) que evita ciclos y elimina la edición manual en Word y Excel",
+      "Control de acceso por roles (RBAC) con captura descentralizada en dependencias y dictamen centralizado en Oficialía Mayor",
+      "Emisión automatizada de oficios .docx para la Subsecretaría de Egresos",
+      "Descripciones de puesto con control de versiones, inmutabilidad y comparativo Antes vs. Después",
+      "Simulador de escenarios presupuestales (sandbox), reestructuración masiva con rollback y conciliación de nómina",
+      "Integridad estructural: prevención de plazas huérfanas y ciclos jerárquicos, con bitácoras de auditoría de cada movimiento",
+      "Inicio de sesión mediante Llave MX"
     ]
   },
   {
