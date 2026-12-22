@@ -29,19 +29,26 @@
   {
     "id": 2,
     "title": "Sistema de Caja UTS",
-    "description": "Plataforma desarrollada de forma autónoma para centralizar revisión, validación, historiales y estadísticas de comprobantes, sustituyendo la gestión por correo electrónico en la universidad.",
-    "image": "assets/Images/inventarioUTS.png",
+    "description": "Plataforma de la UTS, desarrollada en Laboratorios Digitales con la ATDT, que sustituye la gestión de comprobantes de pago por correo electrónico. Caja revisa, valida o declina cada comprobante desde un solo lugar, con historial y estadísticas operativas.",
+    "image": "assets/Images/caja-comprobantes.png",
+    "images": [
+      { "src": "assets/Images/caja-comprobantes.png", "caption": "Listado de comprobantes: filtros por estado y método de pago, previsualización y autorización o rechazo con observaciones (matrícula censurada)." },
+      { "src": "assets/Images/caja-login.png", "caption": "Inicio de sesión del personal de caja." }
+    ],
+    "role": "Desarrollo autónomo de la plataforma dentro del programa Laboratorios Digitales (UTS · ATDT).",
+    "confidential": true,
     "technologies": ["Angular", ".NET", "PostgreSQL"],
     "category": "Institucional",
-    "year": 2025,
+    "year": 2026,
     "status": "Completado",
     "github": "",
     "demo": "",
     "features": [
-      "Revisión y validación centralizada de comprobantes",
-      "Historiales operativos",
-      "Estadísticas para personal administrativo",
-      "Reemplazo del flujo manual por correo"
+      "Reemplazo del flujo de comprobantes por correo electrónico",
+      "Revisión centralizada con búsqueda por matrícula y filtros por estado y método de pago",
+      "Previsualización, impresión y descarga del comprobante",
+      "Autorización o rechazo con observaciones obligatorias al declinar",
+      "Historial y estadísticas operativas para caja"
     ]
   },
   {
