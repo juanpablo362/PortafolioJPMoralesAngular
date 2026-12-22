@@ -53,13 +53,13 @@
           class="group grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 py-8 border-b border-line cursor-pointer card-interactive -mx-4 px-4 sm:mx-0 sm:px-0"
           [appScrollReveal]="revealDelay(i)">
 
-          <div class="md:col-span-4">
-            <div class="aspect-[16/10] overflow-hidden bg-paper border border-line">
-              <img [src]="project.image" [alt]="project.title" class="w-full h-full object-cover">
+          <div class="md:col-span-3">
+            <div class="aspect-[16/10] overflow-hidden bg-paper border border-line max-w-xs">
+              <img [src]="project.image" [alt]="project.title" class="w-full h-full object-cover object-top">
             </div>
           </div>
 
-          <div class="md:col-span-8 flex flex-col justify-center">
+          <div class="md:col-span-9 flex flex-col justify-center">
             <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1 mb-2">
               <h3 class="text-xl sm:text-2xl font-semibold text-ink tracking-tight group-hover:text-ink-soft transition-colors">
                 {{ project.title }}

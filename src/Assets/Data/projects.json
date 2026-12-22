@@ -2,19 +2,28 @@
   {
     "id": 1,
     "title": "SSERUTS — Solicitud de Exámenes de Regularización",
-    "description": "Sistema institucional para gestionar solicitudes de exámenes de regularización en la UTS. En una prueba piloto con 20 alumnos y personal administrativo, el tiempo de gestión pasó de 1–3 días a menos de 30 minutos, con 100% de trazabilidad y satisfacción 4.9/5.",
-    "image": "assets/Images/edutech.png",
+    "description": "Sistema de la UTS, desarrollado en Laboratorios Digitales con la ATDT, que digitaliza la solicitud de exámenes de regularización: el alumno inicia el trámite, se controla el pago en caja y control escolar da seguimiento y agenda la aplicación. En una prueba piloto con 20 alumnos y personal administrativo, el tiempo de gestión pasó de 1–3 días a menos de 30 minutos, con 100% de trazabilidad y satisfacción de 4.9/5.",
+    "image": "assets/Images/sseruts-dashboard.png",
+    "images": [
+      { "src": "assets/Images/sseruts-dashboard.png", "caption": "Dashboard de control escolar: resultados por periodo, filtros y exportación a Excel (matrículas censuradas)." },
+      { "src": "assets/Images/sseruts-solicitud.png", "caption": "Vista del alumno: registro de la solicitud con pago presencial en caja (matrícula censurada)." },
+      { "src": "assets/Images/sseruts-login.png", "caption": "Inicio de sesión con matrícula o número de empleado." }
+    ],
+    "role": "Desarrollador en un equipo de cuatro integrantes del programa Laboratorios Digitales (UTS · ATDT).",
+    "confidential": true,
     "technologies": ["Angular", ".NET", "PostgreSQL", "Scrum"],
     "category": "Institucional",
-    "year": 2025,
+    "year": 2026,
     "status": "Completado",
     "github": "",
     "demo": "",
     "features": [
-      "Flujo de solicitud y validación administrativa",
-      "Trazabilidad completa del proceso",
-      "Reducción de tiempo operativo de días a minutos",
-      "Piloto con usuarios reales y métrica de satisfacción 4.9/5"
+      "Roles de alumno y control escolar con vistas separadas",
+      "Control del pago, de la solicitud y de la agenda de aplicación",
+      "Trazabilidad completa del trámite",
+      "Dashboard por periodo con aprobados, reprobados y pendientes",
+      "Configuración de fechas, roles y máximo de materias reprobadas",
+      "Piloto en 4 fases con encuesta inicial y final: de 1–3 días a menos de 30 minutos, satisfacción 4.9/5"
     ]
   },
   {

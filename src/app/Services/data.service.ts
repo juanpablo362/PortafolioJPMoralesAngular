@@ -2,11 +2,19 @@ import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
 
+export interface ProjectImage {
+  src: string;
+  caption: string;
+}
+
 export interface Project {
   id: number;
   title: string;
   description: string;
   image: string;
+  images?: ProjectImage[];
+  role?: string;
+  confidential?: boolean;
   technologies: string[];
   category: string;
   year: number;

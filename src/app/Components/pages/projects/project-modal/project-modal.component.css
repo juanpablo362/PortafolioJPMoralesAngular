@@ -21,7 +21,7 @@
 .modal-panel {
   position: relative;
   width: 100%;
-  max-width: 42rem;
+  max-width: 64rem;
   margin: auto 0;
   max-height: calc(100vh - 2rem);
   display: flex;
@@ -29,7 +29,7 @@
   overflow: hidden;
   cursor: default;
   background-color: #ffffff;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #d1d5db;
   animation: modalIn 0.25s ease both;
 }
 
@@ -55,30 +55,16 @@
   top: 0.75rem;
   right: 0.75rem;
   z-index: 10;
-  color: #6b7280;
+  color: #4b5563;
   transition: color 0.15s;
   cursor: pointer;
   background: #ffffff;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #d1d5db;
   padding: 0.35rem;
 }
 
 .modal-close:hover {
   color: #111827;
-}
-
-.modal-image {
-  height: 11rem;
-  flex-shrink: 0;
-  background-color: #f5f6f8;
-  overflow: hidden;
-  border-bottom: 1px solid #e5e7eb;
-}
-
-@media (min-width: 640px) {
-  .modal-image {
-    height: 13rem;
-  }
 }
 
 .modal-body {
@@ -90,8 +76,71 @@
 
 @media (min-width: 640px) {
   .modal-body {
-    padding: 1.75rem;
+    padding: 2rem;
   }
+}
+
+.modal-thumb {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border: 1px solid #d1d5db;
+  background-color: #f5f6f8;
+  cursor: zoom-in;
+}
+
+.modal-thumb:hover {
+  border-color: #111827;
+}
+
+.gallery-root {
+  position: fixed;
+  inset: 0;
+  z-index: 110;
+  background-color: rgba(17, 24, 39, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  cursor: zoom-out;
+}
+
+.gallery-inner {
+  width: 100%;
+  max-width: 72rem;
+  cursor: default;
+}
+
+.gallery-image {
+  display: block;
+  width: 100%;
+  max-height: calc(100vh - 9rem);
+  object-fit: contain;
+  background-color: #ffffff;
+}
+
+.gallery-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  color: #ffffff;
+  background-color: rgba(17, 24, 39, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.gallery-btn:hover {
+  background-color: #111827;
+}
+
+.gallery-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
 }
 
 @media (prefers-reduced-motion: reduce) {

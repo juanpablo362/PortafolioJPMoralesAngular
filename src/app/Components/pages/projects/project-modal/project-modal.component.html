@@ -16,57 +16,116 @@
       </svg>
     </button>
 
-    <div class="modal-image">
-      <img [src]="project.image" [alt]="project.title" class="w-full h-full object-cover">
-    </div>
-
     <div class="modal-body">
-      <div class="flex flex-wrap items-center gap-2 mb-3">
-        <span class="text-xs font-mono text-muted">{{ project.category }}</span>
+      <div class="flex flex-wrap items-center gap-2 mb-3 pr-10">
+        <span class="text-xs font-mono font-medium text-ink-soft">{{ project.category }}</span>
         <span class="text-xs font-mono text-muted">·</span>
-        <span class="text-xs font-mono text-muted">{{ project.status }}</span>
-        <span class="text-xs font-mono text-muted ml-auto">{{ project.year }}</span>
+        <span class="text-xs font-mono font-medium text-ink-soft">{{ project.status }}</span>
+        <span class="text-xs font-mono text-muted">·</span>
+        <span class="text-xs font-mono font-medium text-ink-soft">{{ project.year }}</span>
       </div>
 
-      <h2 class="text-2xl sm:text-3xl font-semibold text-ink mb-4 tracking-tight pr-8">
+      <h2 class="text-2xl sm:text-3xl font-semibold text-ink mb-6 tracking-tight pr-10">
         {{ project.title }}
       </h2>
 
-      <p class="text-ink-soft text-sm sm:text-base leading-relaxed mb-6">
-        {{ project.description }}
-      </p>
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+        <div class="md:col-span-8 order-2 md:order-1">
+          <p class="text-ink-soft text-sm sm:text-base leading-relaxed mb-6">
+            {{ project.description }}
+          </p>
 
-      <div *ngIf="project.technologies?.length" class="mb-6">
-        <h4 class="text-xs font-mono text-muted mb-3">Tecnologías</h4>
-        <div class="flex flex-wrap gap-1.5">
-          <span *ngFor="let tech of project.technologies" class="tag">{{ tech }}</span>
+          <div *ngIf="project.role" class="mb-6">
+            <h4 class="text-xs font-mono text-muted mb-2">Mi rol</h4>
+            <p class="text-ink-soft text-sm leading-relaxed">{{ project.role }}</p>
+          </div>
+
+          <div>
+            <h4 class="text-xs font-mono text-muted mb-3">Características</h4>
+            <ul class="space-y-2">
+              <li *ngFor="let feature of project.features" class="text-ink-soft text-sm flex items-start gap-2">
+                <span class="text-muted font-mono shrink-0">—</span>
+                <span>{{ feature }}</span>
+              </li>
+            </ul>
+          </div>
         </div>
+
+        <aside class="md:col-span-4 order-1 md:order-2 space-y-5">
+          <button
+            *ngIf="images.length"
+            type="button"
+            (click)="openGallery(0)"
+            class="modal-thumb group"
+            [attr.aria-label]="'Ver imágenes de ' + project.title">
+            <img [src]="images[0].src" [alt]="images[0].caption || project.title" class="w-full h-full object-cover object-top">
+          </button>
+
+          <div class="flex flex-col gap-2">
+            <button *ngIf="images.length" type="button" (click)="openGallery(0)" class="btn-secondary w-full">
+              Ver imágenes ({{ images.length }})
+            </button>
+            <button *ngIf="project.demo" (click)="openLink(project.demo)" class="btn-primary w-full">
+              Ver demo
+            </button>
+            <button *ngIf="project.github" (click)="openLink(project.github)" class="btn-secondary w-full">
+              Ver en GitHub
+            </button>
+          </div>
+
+          <p *ngIf="project.confidential" class="text-xs text-muted leading-relaxed">
+            Proyecto institucional: las capturas son limitadas y los datos personales están censurados.
+          </p>
+
+          <div *ngIf="project.technologies?.length">
+            <h4 class="text-xs font-mono text-muted mb-2">Tecnologías</h4>
+            <div class="flex flex-wrap gap-1.5">
+              <span *ngFor="let tech of project.technologies" class="tag">{{ tech }}</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <div
+    *ngIf="currentImage"
+    class="gallery-root"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Imágenes del proyecto"
+    (click)="closeGallery(); $event.stopPropagation()">
+
+    <div class="gallery-inner" (click)="$event.stopPropagation()">
+      <div class="flex items-center justify-between mb-3 text-white">
+        <span class="text-xs font-mono">{{ (galleryIndex ?? 0) + 1 }} / {{ images.length }}</span>
+        <button type="button" (click)="closeGallery()" class="gallery-btn" aria-label="Cerrar imágenes">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
       </div>
 
-      <div class="mb-8">
-        <h4 class="text-xs font-mono text-muted mb-3">Características</h4>
-        <ul class="space-y-2">
-          <li *ngFor="let feature of project.features" class="text-ink-soft text-sm flex items-start gap-2">
-            <span class="text-muted font-mono shrink-0">—</span>
-            {{ feature }}
-          </li>
-        </ul>
+      <div class="relative">
+        <img [src]="currentImage.src" [alt]="currentImage.caption || project.title" class="gallery-image">
+
+        <ng-container *ngIf="images.length > 1">
+          <button type="button" (click)="prevImage()" class="gallery-btn gallery-nav left-2" aria-label="Imagen anterior">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 19l-7-7 7-7"></path>
+            </svg>
+          </button>
+          <button type="button" (click)="nextImage()" class="gallery-btn gallery-nav right-2" aria-label="Imagen siguiente">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 5l7 7-7 7"></path>
+            </svg>
+          </button>
+        </ng-container>
       </div>
 
-      <div class="flex flex-col sm:flex-row gap-3">
-        <button
-          *ngIf="project.demo"
-          (click)="openLink(project.demo)"
-          class="btn-primary flex-1">
-          Ver demo
-        </button>
-        <button
-          *ngIf="project.github"
-          (click)="openLink(project.github)"
-          [class]="project.demo ? 'btn-secondary flex-1' : 'btn-primary flex-1 w-full'">
-          Ver en GitHub
-        </button>
-      </div>
+      <p *ngIf="currentImage.caption" class="text-sm text-gray-200 mt-3 leading-relaxed">
+        {{ currentImage.caption }}
+      </p>
     </div>
   </div>
 </div>
