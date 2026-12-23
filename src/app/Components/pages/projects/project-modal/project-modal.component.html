@@ -68,9 +68,16 @@
             <button *ngIf="project.demo" (click)="openLink(project.demo)" class="btn-primary w-full">
               Ver demo
             </button>
-            <button *ngIf="project.github" (click)="openLink(project.github)" class="btn-secondary w-full">
-              Ver en GitHub
-            </button>
+            <ng-container *ngIf="project.links?.length; else singleRepo">
+              <button *ngFor="let link of project.links" (click)="openLink(link.url)" class="btn-secondary w-full">
+                {{ link.label }}
+              </button>
+            </ng-container>
+            <ng-template #singleRepo>
+              <button *ngIf="project.github" (click)="openLink(project.github)" class="btn-secondary w-full">
+                Ver en GitHub
+              </button>
+            </ng-template>
           </div>
 
           <p *ngIf="project.confidential" class="text-xs text-muted leading-relaxed">

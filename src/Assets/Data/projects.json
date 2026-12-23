@@ -81,73 +81,33 @@
   },
   {
     "id": 4,
-    "title": "Inventario UTS",
-    "description": "Aplicación web para gestionar el inventario de laboratorios de cómputo de la universidad: entregas, devoluciones y control con código QR.",
-    "image": "assets/Images/inventarioUTS.png",
-    "technologies": ["Angular", ".NET", "SQL Server"],
-    "category": "Institucional",
-    "year": 2024,
-    "status": "Completado",
-    "github": "",
-    "demo": "",
-    "features": [
-      "Panel de administración",
-      "Validación de entregas y devoluciones",
-      "Código QR para inventariado",
-      "Autenticación JWT"
-    ]
-  },
-  {
-    "id": 5,
-    "title": "FarmaAlert",
-    "description": "Sistema escolar en equipo para un pastillero inteligente IoT con alertas y control de stock. Rol de Scrum Master; enfoque en backend y aplicación móvil.",
-    "image": "assets/Images/farmaAlert.png",
-    "technologies": ["Angular", ".NET", "PostgreSQL", "Scrum"],
+    "title": "Arcano Pizza",
+    "description": "Proyecto escolar en equipo: aplicación web de pedidos de pizza con una experiencia diferenciada para clientes, empleados, repartidores y administradores. La plataforma integra el catálogo, el carrito, las promociones, los pagos y la gestión de pedidos mediante una API REST, y está desplegada en Azure con CI/CD.",
+    "image": "assets/Images/arcano-menu.png",
+    "images": [
+      { "src": "assets/Images/arcano-menu.png", "caption": "Menú público con catálogo por categorías: pizzas, promociones, pizzas especiales, bebidas y extras." },
+      { "src": "assets/Images/arcano-detalle.png", "caption": "Detalle de producto con descripción, ingredientes y precio." }
+    ],
+    "role": "Desarrollador full stack en un equipo escolar. Trabajé en el frontend en Angular y en la API REST en .NET, y configuré el pipeline de CI/CD en Azure DevOps con despliegue en Azure.",
+    "technologies": ["Angular", ".NET", "PostgreSQL", "Azure DevOps", "Stripe"],
     "category": "Full Stack",
-    "year": 2025,
+    "year": 2026,
     "status": "Completado",
-    "github": "https://github.com/JuanCruz1103/FarmaAlert",
-    "demo": "https://xxaas.github.io/farmaalert.com",
+    "github": "https://github.com/juanpablo362/arcanoPizzaFront",
+    "demo": "https://arcanopizza.store/",
+    "links": [
+      { "label": "GitHub · Frontend", "url": "https://github.com/juanpablo362/arcanoPizzaFront" },
+      { "label": "GitHub · API", "url": "https://github.com/ArcanoSoftwares/ArcanoPizza_API" },
+      { "label": "GitHub · App móvil y reloj (prototipo)", "url": "https://github.com/juanpablo362/ArcanoWear" }
+    ],
     "features": [
-      "Alertas de medicación",
-      "Control de stock",
-      "Dashboard de métricas",
-      "Scrum de extremo a extremo"
-    ]
-  },
-  {
-    "id": 6,
-    "title": "JPStore",
-    "description": "Plataforma personal de comercio electrónico con catálogo, carrito, autenticación JWT y panel administrativo sobre .NET y Angular.",
-    "image": "assets/Images/jpstore.png",
-    "technologies": [".NET", "Angular", "SQL Server", "Azure"],
-    "category": "Full Stack",
-    "year": 2024,
-    "status": "Completado",
-    "github": "",
-    "demo": "",
-    "features": [
-      "Autenticación JWT",
-      "Gestión de productos",
-      "Carrito de compras",
-      "Panel administrativo"
-    ]
-  },
-  {
-    "id": 7,
-    "title": "Gestor de finanzas personales",
-    "description": "Aplicación web para ingresos, gastos, presupuestos y reportes. Proyecto personal en desarrollo.",
-    "image": "assets/Images/gestor-de-finanzas.png",
-    "technologies": ["Angular", "Node.js", "PostgreSQL"],
-    "category": "Full Stack",
-    "year": 2025,
-    "status": "En desarrollo",
-    "github": "https://github.com/juanpablo362/finances-app",
-    "demo": "",
-    "features": [
-      "Gestión de ingresos y gastos",
-      "Presupuestos y categorías",
-      "Exportación de reportes"
+      "Experiencia de compra: catálogo, detalle de productos y carrito",
+      "Panel de administración para productos, usuarios y promociones",
+      "Gestión de pedidos con interfaces para empleados y repartidores",
+      "Pagos en línea con Stripe y autenticación con JWT y roles",
+      "Arquitectura frontend por funcionalidades (core, shared, features, layouts) con componentes reutilizables y carga diferida",
+      "API REST en .NET con capas, PostgreSQL, auditoría de solicitudes y medidas de seguridad basadas en OWASP",
+      "CI/CD con Azure DevOps: pruebas automáticas y despliegue en Azure Static Web Apps y App Service"
     ]
   }
 ]

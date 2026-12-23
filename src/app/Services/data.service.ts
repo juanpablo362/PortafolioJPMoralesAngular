@@ -7,12 +7,18 @@ export interface ProjectImage {
   caption: string;
 }
 
+export interface ProjectLink {
+  label: string;
+  url: string;
+}
+
 export interface Project {
   id: number;
   title: string;
   description: string;
   image: string;
   images?: ProjectImage[];
+  links?: ProjectLink[];
   role?: string;
   confidential?: boolean;
   technologies: string[];
