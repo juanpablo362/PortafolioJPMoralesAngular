@@ -179,24 +179,6 @@ p {
     color: var(--ink);
   }
 
-  .filter-chip {
-    @apply px-2.5 py-1 text-xs font-mono font-medium transition-colors duration-150;
-    color: var(--ink-soft);
-    border: 1px solid transparent;
-    background-color: transparent;
-    border-radius: 2px;
-  }
-
-  .filter-chip:hover {
-    color: var(--ink);
-  }
-
-  .filter-chip-active {
-    color: var(--ink);
-    border-color: #9ca3af;
-    background-color: var(--paper);
-  }
-
   .field {
     @apply w-full px-3 py-2.5 text-sm transition-colors;
     background-color: var(--paper-raised);
@@ -279,8 +261,7 @@ p {
     .btn-primary,
     .btn-secondary,
     .btn-accent,
-    .nav-link,
-    .filter-chip {
+    .nav-link {
       min-height: 44px;
     }
 

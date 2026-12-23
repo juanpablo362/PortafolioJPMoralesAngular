@@ -18,37 +18,9 @@
     </div>
 
     <ng-container *ngIf="!isLoading && !error">
-      <div class="mb-8 flex flex-col gap-3">
-        <div class="flex flex-wrap items-center gap-1">
-          <span class="text-xs font-mono font-medium text-ink-soft mr-2">Categoría</span>
-          <button
-            *ngFor="let category of categories"
-            (click)="filterByCategory(category)"
-            class="filter-chip"
-            [class.filter-chip-active]="selectedCategory === category"
-            [attr.aria-pressed]="selectedCategory === category">
-            {{ category === 'all' ? 'Todos' : category }}
-          </button>
-        </div>
-        <div class="flex flex-wrap items-center gap-1">
-          <span class="text-xs font-mono font-medium text-ink-soft mr-2">Stack</span>
-          <button
-            *ngFor="let tech of technologies"
-            (click)="filterByTechnology(tech)"
-            class="filter-chip"
-            [class.filter-chip-active]="selectedTechnology === tech"
-            [attr.aria-pressed]="selectedTechnology === tech">
-            {{ tech === 'all' ? 'Todos' : tech }}
-          </button>
-        </div>
-        <button *ngIf="hasActiveFilters()" (click)="clearFilters()" class="text-xs font-mono text-ink-soft hover:text-ink transition-colors self-start underline underline-offset-2">
-          Limpiar filtros
-        </button>
-      </div>
-
       <div class="border-t border-line">
         <article
-          *ngFor="let project of filteredProjects; let i = index"
+          *ngFor="let project of projects; let i = index"
           (click)="openProjectModal(project)"
           class="group grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 py-8 border-b border-line cursor-pointer card-interactive -mx-4 px-4 sm:mx-0 sm:px-0"
           [appScrollReveal]="revealDelay(i)">
@@ -94,10 +66,6 @@
         </article>
       </div>
 
-      <div *ngIf="filteredProjects.length === 0" class="text-center py-20">
-        <p class="text-muted mb-4">No se encontraron proyectos con esos filtros.</p>
-        <button (click)="clearFilters()" class="btn-secondary">Ver todos</button>
-      </div>
     </ng-container>
   </div>
 </div>
